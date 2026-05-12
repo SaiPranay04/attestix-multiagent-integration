@@ -1,0 +1,30 @@
+# Unregulated Mode
+python Hospital/agents/medical_board.py
+
+# Attestix Compliant Mode
+python Hospital/c_agents/compliant_medical_board.py
+
+# Unregulated Mode
+python Court/main_court.py
+
+# Attestix Compliant Mode
+python Court/compliant_main_court.py
+
+# Unregulated Mode
+python ESG/main_esg.py
+
+# Attestix Compliant Mode
+python ESG/compliant_main_esg.py
+
+# Unregulated Mode
+python Agents/main_finance.py
+
+# Attestix Compliant Mode
+python Agents/compliant_main_finance.py
+
+#Unregulated Mode
+python Agents/main_finance.py
+
+#compliant Mode
+python Agents/compliant_main_finance.py
+

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.VibeTensor/attestix",
+  "title": "Attestix",
+  "description": "AI agent identity, W3C credentials, EU AI Act compliance. 47 MCP tools.",
+  "repository": {
+    "url": "https://github.com/VibeTensor/attestix",
+    "source": "github"
+  },
+  "version": "0.3.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "attestix",
+      "version": "0.3.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
